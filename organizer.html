@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Court — Organizer</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="organizer">
+<header class="top">
+  <a class="brand" href="index.html"><img src="casa-logo.png" alt="CASA"><span>CASA</span></a>
+  <div id="topRight" class="top-right"></div>
+</header>
+<div id="app"></div>
+
+<div id="personModal" class="modalbg"><div class="modal">
+  <div class="head"><div><h2>Add individual registrant</h2><div class="sub">Added as Not arrived.</div></div><button class="btn" onclick="closePersonModal()">×</button></div>
+  <form id="personForm"><div class="formgrid">
+    <div class="field"><label>Registration ID</label><input id="fId" placeholder="Auto-generated"></div>
+    <div class="field"><label>Gender *</label><select id="fGender" required><option value="">Select</option><option>Male</option><option>Female</option></select></div>
+    <div class="field full"><label>Full name *</label><input id="fName" required></div>
+    <div class="field"><label>Email</label><input id="fEmail" type="email"></div>
+    <div class="field"><label>Skill</label><select id="fSkill"><option>Not specified</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+  </div><div id="personFormError" class="error hidden"></div>
+  <div class="modal-actions"><button type="button" class="btn" onclick="closePersonModal()">Cancel</button><button class="btn primary">Add player</button></div></form>
+</div></div>
+<input id="csvFile" type="file" accept=".csv,text/csv" hidden><script src="app.js"></script></body></html>
